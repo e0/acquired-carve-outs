@@ -3359,5 +3359,53 @@
       }
     ],
     "url": "https://www.acquired.fm/episodes/seinfeld"
+  },
+  {
+    "title": "LEGO",
+    "episode": "Season undefined, Episode 4",
+    "date": "December 6, 2026",
+    "carveOuts": [
+      {
+        "name": "The Wall Street Journal Weekend Edition (Physical Print Subscription)",
+        "link": "https://link.acquired.fm/wsj-print-carveout"
+      },
+      {
+        "name": "Project Hail Mary",
+        "link": "https://www.imdb.com/title/tt12042730/"
+      },
+      {
+        "name": "Eleven Reader",
+        "link": "https://link.acquired.fm/elevenreader-carveout"
+      },
+      {
+        "name": "Lorne",
+        "link": "https://www.imdb.com/title/tt39847629/"
+      },
+      {
+        "name": "You Can See Everything",
+        "link": "https://www.imdb.com/title/tt45368240/"
+      },
+      {
+        "name": "The Wall Street Journal Weekend Edition (Physical Print Subscription)",
+        "link": "https://link.acquired.fm/wsj-print-carveout"
+      },
+      {
+        "name": "Project Hail Mary",
+        "link": "https://www.imdb.com/title/tt12042730/"
+      },
+      {
+        "name": "Eleven Reader",
+        "link": "https://link.acquired.fm/elevenreader-carveout"
+      },
+      {
+        "name": "Lorne",
+        "link": "https://www.imdb.com/title/tt39847629/"
+      },
+      {
+        "name": "You Can See Everything",
+        "link": "https://www.imdb.com/title/tt45368240/"
+      }
+    ],
+    "url": "https://www.acquired.fm/episodes/lego"
   }
 ]
