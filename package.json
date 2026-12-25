@@ -2,9 +2,16 @@
   "name": "acquired-carve-outs",
   "type": "module",
   "scripts": {
-    "prepare": "vp config"
+    "prepare": "vp config",
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "categorize": "tsx categorize.ts",
+    "update": "tsx update.ts",
+    "seed": "tsx seed.ts"
   },
   "devDependencies": {
+    "@google/genai": "^1.0.0",
     "puppeteer": "^22.15.0",
     "tsx": "latest",
     "vite": "npm:@voidzero-dev/vite-plus-core@^0.1.16",

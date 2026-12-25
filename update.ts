@@ -28,9 +28,14 @@ const getCareveoutsForPage = async (url: string) => {
     return null;
   });
 
-  const episode = metadata
-    ? `Season ${metadata.seasonNumber}, Episode ${metadata.episodeNumber}`
-    : "";
+  const episodeParts: string[] = [];
+  if (metadata?.seasonNumber !== undefined && metadata?.seasonNumber !== null) {
+    episodeParts.push(`Season ${metadata.seasonNumber}`);
+  }
+  if (metadata?.episodeNumber !== undefined && metadata?.episodeNumber !== null) {
+    episodeParts.push(`Episode ${metadata.episodeNumber}`);
+  }
+  const episode = episodeParts.join(", ");
 
   const date = metadata?.datePublished
     ? new Date(metadata.datePublished).toLocaleDateString("en-US", {
@@ -42,6 +47,21 @@ const getCareveoutsForPage = async (url: string) => {
 
   const carveOuts = await page.evaluate(() => {
     const items: { name: string; link: string | null; carver?: string }[] = [];
+    const visitedLists = new Set<Element>();
+    const sectionHeadings = new Set([
+      "books",
+      "articles",
+      "podcasts",
+      "music",
+      "movies",
+      "apps",
+      "products",
+      "video",
+      "videos",
+      "video games",
+      "parenting",
+    ]);
+
     const headings = document.querySelectorAll("strong, h1, h2, h3, h4, h5, h6");
     for (const heading of headings) {
       if (!heading.textContent?.toLowerCase().includes("carve")) continue;
@@ -52,20 +72,49 @@ const getCareveoutsForPage = async (url: string) => {
         nextElement = nextElement.nextElementSibling;
       }
 
-      if (nextElement && nextElement.tagName === "UL") {
+      if (nextElement && nextElement.tagName === "UL" && !visitedLists.has(nextElement)) {
+        visitedLists.add(nextElement);
         nextElement.querySelectorAll("li").forEach((li) => {
-          const textParts = li.innerText.split(":").map((part) => part.trim());
-          const linkElement = li.querySelector("a");
+          // Skip parent <li> elements that wrap a nested list
+          if (li.querySelector("ul, ol")) return;
 
-          const name = textParts.length > 1 ? textParts[1] : textParts[0];
+          const rawText = li.innerText
+            .replace(/[\u200B-\u200D\uFEFF\u00A0]/g, " ")
+            .replace(/\s+/g, " ")
+            .trim();
+          const linkElement = li.querySelector("a");
+          const link = linkElement ? linkElement.href : null;
+
+          if (!rawText) return;
+          if (!link && sectionHeadings.has(rawText.toLowerCase())) return;
+
+          const emDashMatch = rawText.match(/^(Ben|David)\s*[—–]\s*(.+)$/i);
+          let name = rawText;
+          let carver: string | undefined;
+
+          if (emDashMatch) {
+            carver = emDashMatch[1];
+            name = emDashMatch[2].trim();
+          } else {
+            const colonIdx = rawText.indexOf(":");
+            if (colonIdx > 0) {
+              const left = rawText.slice(0, colonIdx).trim();
+              const right = rawText.slice(colonIdx + 1).trim();
+              if (right && !/https?$/i.test(left)) {
+                carver = left;
+                name = right;
+              }
+            }
+          }
+
+          if (!name) return;
 
           const item: { name: string; link: string | null; carver?: string } = {
             name,
-            link: linkElement ? linkElement.href : null,
+            link,
           };
-
-          if (textParts.length > 1) {
-            item.carver = textParts[0];
+          if (carver) {
+            item.carver = carver;
           }
 
           items.push(item);
