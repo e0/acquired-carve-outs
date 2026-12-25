@@ -41,12 +41,12 @@
     "date": "July 5, 2016",
     "carveOuts": [
       {
-        "name": "The Talk Show live at WWDC 2016 with Phil Schiller & Craig Federighi",
+        "name": "The Talk Show live at WWDC 2016 with Phil Schiller & Craig Federighi",
         "link": "http://daringfireball.net/thetalkshow/2016/06/17/ep-158",
         "carver": "Ben"
       },
       {
-        "name": "The Score Takes Care of Itself by legendary 49ers coach Bill Walsh, originally recommended by Jack Dorsey (no relation to Scott",
+        "name": "The Score Takes Care of Itself by legendary 49ers coach Bill Walsh, originally recommended by Jack Dorsey (no relation to Scott",
         "link": "https://www.amazon.com/Score-Takes-Care-Itself-Philosophy-ebook/dp/B002G54Y04",
         "carver": "David"
       },
@@ -69,7 +69,7 @@
         "carver": "Ben"
       },
       {
-        "name": "OKR's and regular goal setting, including great \"how to\" from",
+        "name": "OKR's and regular goal setting, including great \"how to\" from",
         "link": "https://en.wikipedia.org/wiki/OKR",
         "carver": "David"
       }
@@ -87,7 +87,7 @@
         "carver": "Ben"
       },
       {
-        "name": "Simon Sinek's \"Start with Why\" TED Talk\n‍",
+        "name": "Simon Sinek's \"Start with Why\" TED Talk",
         "link": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action?language=en",
         "carver": "David"
       }
@@ -110,7 +110,7 @@
         "carver": "David"
       },
       {
-        "name": "Mindset by Carol Dweck, Shoe Dog by Phil Knight, Originals",
+        "name": "Mindset by Carol Dweck, Shoe Dog by Phil Knight, Originals",
         "link": "https://www.amazon.com/Mindset-Psychology-Success-Carol-Dweck-ebook/dp/B000FCKPHG",
         "carver": "Taylor"
       }
@@ -192,7 +192,7 @@
         "carver": "David"
       },
       {
-        "name": "",
+        "name": "The Struts",
         "link": null,
         "carver": "Kathleen"
       }
@@ -228,7 +228,7 @@
         "carver": "Ben"
       },
       {
-        "name": "SOMA the Musical starring our very own Acquired listener, the brilliant and talented Jake Saper!",
+        "name": "SOMA the Musical starring our very own Acquired listener, the brilliant and talented Jake Saper!",
         "link": "http://venturebeat.com/2016/10/20/south-of-market-the-musical-perfectly-mocks-tech-industry-egos/",
         "carver": "David"
       }
@@ -277,7 +277,7 @@
     "date": "December 16, 2016",
     "carveOuts": [
       {
-        "name": "OK Go - The One Moment",
+        "name": "OK Go - The One Moment",
         "link": "http://okgo.net/2016/11/23/the-one-moment/",
         "carver": "Ben"
       },
@@ -305,7 +305,7 @@
         "carver": "Ben"
       },
       {
-        "name": "Cormac McCarthy (author of All the Pretty Horses, No Country for Old Men, etc)'s contribution to W. Brian Arthur's landmark paper about the economics of the internet, \"Increasing Returns and the New World of Business\"",
+        "name": "Cormac McCarthy (author of All the Pretty Horses, No Country for Old Men, etc)'s contribution to W. Brian Arthur's landmark paper about the economics of the internet, \"Increasing Returns and the New World of Business\"",
         "link": "https://andrewbatson.com/2016/12/13/cormac-mccarthys-contribution-to-the-theory-of-increasing-returns/",
         "carver": "David"
       },
@@ -409,7 +409,7 @@
     "date": "February 8, 2017",
     "carveOuts": [
       {
-        "name": "Taming the Mammoth on Wait But Why",
+        "name": "Taming the Mammoth on Wait But Why",
         "link": "http://waitbutwhy.com/2014/06/taming-mammoth-let-peoples-opinions-run-life.html",
         "carver": "Ben"
       },
@@ -432,7 +432,7 @@
     "date": "March 4, 2017",
     "carveOuts": [
       {
-        "name": "The Bill Simmons Podcast with Ben Thompson",
+        "name": "The Bill Simmons Podcast with Ben Thompson",
         "link": "https://itunes.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613?mt=2",
         "carver": "Ben"
       },
@@ -450,7 +450,7 @@
     "date": "March 13, 2017",
     "carveOuts": [
       {
-        "name": "The famous University of Washington's \"Love Lab\" Dr. John Gottman",
+        "name": "The famous University of Washington's \"Love Lab\" Dr. John Gottman",
         "link": "https://en.wikipedia.org/wiki/John_Gottman",
         "carver": "Ben"
       },
@@ -478,7 +478,7 @@
         "carver": "Ben"
       },
       {
-        "name": "The Wizard and the Bruiser podcast",
+        "name": "The Wizard and the Bruiser podcast",
         "link": "https://itunes.apple.com/us/podcast/wizard-and-the-bruiser/id1153017150?mt=2",
         "carver": "David"
       },
@@ -799,10 +799,6 @@
     "date": "December 18, 2017",
     "carveOuts": [
       {
-        "name": "Books",
-        "link": null
-      },
-      {
         "name": "His Dark Materials trilogy by Philip Pullman",
         "link": "https://www.amazon.com/Materials-Omnibus-Golden-Compass-Spyglass/dp/0375847227"
       },
@@ -815,20 +811,12 @@
         "link": "https://www.amazon.com/Wooden-Leadership-Create-Winning-Organization/dp/0071453393/ref=sr_1_1?"
       },
       {
-        "name": "Articles",
-        "link": null
-      },
-      {
         "name": "\"The Great AI Awakening\" New York Times Magazine",
         "link": "https://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html"
       },
       {
         "name": "\"Founder Friendly\" AVC blog",
         "link": "http://avc.com/2017/08/founder-friendly/"
-      },
-      {
-        "name": "Podcasts",
-        "link": null
       },
       {
         "name": "\"The Ezra Klein Show\" featuring Yuval Noah Harari",
@@ -839,20 +827,12 @@
         "link": "https://soundcloud.com/the-bill-simmons-podcast/rockets-gm-daryl-morey-and-music-legend-jimmy-iovine-ep-233"
       },
       {
-        "name": "Music",
-        "link": null
-      },
-      {
         "name": "Bruce Springsteen and The E Street Band live at the Hammersmith Odeon London in 1975",
         "link": "https://www.amazon.com/Hammersmith-Odeon-London-75-2CD/dp/B000E97X66"
       },
       {
         "name": "A Moment Apart by Odesza",
         "link": "https://odesza.bandcamp.com/album/a-moment-apart"
-      },
-      {
-        "name": "Movies",
-        "link": null
       },
       {
         "name": "Creed",
@@ -865,10 +845,6 @@
       {
         "name": "The Last Jedi",
         "link": "http://www.imdb.com/title/tt2527336/"
-      },
-      {
-        "name": "Apps",
-        "link": null
       },
       {
         "name": "YouTube",
@@ -1460,7 +1436,7 @@
         "carver": "How to Make a Spaceship https"
       },
       {
-        "name": "//www.amazon.com/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0812993012/\n‍",
+        "name": "//www.amazon.com/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0812993012/",
         "link": "https://www.amazon.com/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0812993012/",
         "carver": "Creativity, Inc. https"
       }
@@ -1478,7 +1454,7 @@
         "carver": "David"
       },
       {
-        "name": "Meow Wolf + documentary\n‍",
+        "name": "Meow Wolf + documentary",
         "link": "https://meowwolf.com/explore/origin-story",
         "carver": "Ben"
       }
@@ -1503,12 +1479,14 @@
     "date": "December 10, 2020",
     "carveOuts": [
       {
-        "name": "David — San Francisco Ballet's Nutcracker",
-        "link": "https://www.sfballet.org/productions/nutcracker-online/"
+        "name": "San Francisco Ballet's Nutcracker",
+        "link": "https://www.sfballet.org/productions/nutcracker-online/",
+        "carver": "David"
       },
       {
-        "name": "Ben — Star Wars Lofi HipHop",
-        "link": "https://open.spotify.com/playlist/5iu1sp3UBb1rjf8KNKETtJ?si=WxPdJcRpSnelHN9qh0xYSw"
+        "name": "Star Wars Lofi HipHop",
+        "link": "https://open.spotify.com/playlist/5iu1sp3UBb1rjf8KNKETtJ?si=WxPdJcRpSnelHN9qh0xYSw",
+        "carver": "Ben"
       }
     ],
     "url": "https://www.acquired.fm/episodes/airbnb"
@@ -2511,7 +2489,7 @@
         "link": "https://www.perplexity.ai/"
       },
       {
-        "name": "The Score Takes Care of Itself\n‍",
+        "name": "The Score Takes Care of Itself",
         "link": "https://www.amazon.com/Score-Takes-Care-Itself-Philosophy/dp/1591843472"
       }
     ],
@@ -2535,7 +2513,7 @@
         "link": "https://bit.ly/3PmJjhV"
       },
       {
-        "name": "Class of Palm Beach (and the Mini Kelly inside the Birkin!!)\n‍",
+        "name": "Class of Palm Beach (and the Mini Kelly inside the Birkin!!)",
         "link": "https://www.instagram.com/classofpalmbeach/"
       }
     ],
@@ -2563,7 +2541,7 @@
         "link": "https://www.juliarundberg.com/"
       },
       {
-        "name": "Summer Health\n‍",
+        "name": "Summer Health",
         "link": "https://www.summerhealth.com/"
       }
     ],
@@ -2587,7 +2565,7 @@
         "link": "https://www.apple.com/macbook-air/"
       },
       {
-        "name": "Model Y\n‍",
+        "name": "Model Y",
         "link": "https://www.tesla.com/modely"
       }
     ],
@@ -2658,7 +2636,7 @@
         "link": "https://www.youtube.com/c/theqbschool"
       },
       {
-        "name": "Ice Cube at the World Series\n‍",
+        "name": "Ice Cube at the World Series",
         "link": "https://youtu.be/C-Cv9z86cOE?si=lknKUOgzst4HTW2X"
       }
     ],
@@ -2682,7 +2660,7 @@
         "link": "https://www.imdb.com/title/tt14688458/"
       },
       {
-        "name": "Home Alone\n‍",
+        "name": "Home Alone",
         "link": "https://www.imdb.com/title/tt0099785/"
       }
     ],
@@ -2702,7 +2680,7 @@
         "link": "https://www.imdb.com/title/tt0976014/"
       },
       {
-        "name": "Who is Michael Ovitz?\n‍",
+        "name": "Who is Michael Ovitz?",
         "link": "https://www.amazon.com/dp/B07B2HS77M/"
       }
     ],
@@ -2726,7 +2704,7 @@
         "link": "https://www.imdb.com/title/tt6710474/"
       },
       {
-        "name": "Asianometry\n‍",
+        "name": "Asianometry",
         "link": "https://www.youtube.com/asianometry"
       }
     ],
@@ -2746,7 +2724,7 @@
         "link": "https://open.spotify.com/episode/6xGGNXHVEVrEqH0kh0xbbz?si=mzd5tDwOTcOIh8zScIqk2A"
       },
       {
-        "name": "Eleven Reader\n‍",
+        "name": "Eleven Reader",
         "link": "https://elevenreader.io/"
       }
     ],
@@ -2762,7 +2740,7 @@
         "link": "https://www.imdb.com/title/tt11280740/"
       },
       {
-        "name": "Stratechery\n‍",
+        "name": "Stratechery",
         "link": "https://stratechery.com/"
       }
     ],
@@ -2847,7 +2825,7 @@
         "link": "https://www.amazon.com/Sony-Premium-Compact-1-0-type-DSCRX100M7/dp/B07VPQV7BY?th=1"
       },
       {
-        "name": "Carissimi clothing\n‍",
+        "name": "Carissimi clothing",
         "link": "https://bit.ly/acqcarissimi"
       }
     ],
@@ -2880,7 +2858,7 @@
         "link": "https://seaofstarsgame.co/"
       },
       {
-        "name": "Stepchange Podcast\n‍",
+        "name": "Stepchange Podcast",
         "link": "https://open.spotify.com/show/3RHJ129caYkxh2FliqtaBP?si=2bef3a854e084a39"
       }
     ],
@@ -2924,7 +2902,7 @@
         "link": "https://www.nike.com/t/vomero-plus-mens-road-running-shoes-5npsVBwT"
       },
       {
-        "name": "Hermanos Gutiérrez\n‍",
+        "name": "Hermanos Gutiérrez",
         "link": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
       }
     ],
@@ -2935,11 +2913,6 @@
     "episode": "",
     "date": "December 14, 2025",
     "carveOuts": [
-      {
-        "name": "The Name of the Wind by Patrick Rothfuss\nScience, the Endless Frontier by Vannevar Bush\nLast Man Standing",
-        "link": "https://www.amazon.com/Name-Wind-Kingkiller-Chronicle/dp/0756404746",
-        "carver": "Books"
-      },
       {
         "name": "The Name of the Wind by Patrick Rothfuss",
         "link": "https://www.amazon.com/Name-Wind-Kingkiller-Chronicle/dp/0756404746"
@@ -2964,11 +2937,6 @@
       {
         "name": "Morris Chang's Autobiography",
         "link": "https://karinabao.substack.com/p/morris-changs-memoir-chapter-1-english"
-      },
-      {
-        "name": "Against the Rules\nRevisionist History\nSmartLess\nThe Daily\nThe Bill Simmons Podcast\nGraham Duncan on Invest Like the Best\nGlue Guys",
-        "link": "https://atrpodcast.com/",
-        "carver": "Podcasts"
       },
       {
         "name": "Against the Rules",
@@ -2997,11 +2965,6 @@
       {
         "name": "Glue Guys",
         "link": "https://open.spotify.com/show/18n6FcVMR5J0hSeboeETPc?si=e33a5c76cca14289"
-      },
-      {
-        "name": "Jay Kelly\nThe Rehearsal\nDoug DeMuro\nTires\nF1 The Movie\nAndor\nFallout\nSeverance\nSilo",
-        "link": "https://www.imdb.com/title/tt30446847/",
-        "carver": "Video"
       },
       {
         "name": "Jay Kelly",
@@ -3040,22 +3003,12 @@
         "link": "https://tv.apple.com/us/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice"
       },
       {
-        "name": "Sea of Stars\nKirby and the Forgotten Land",
-        "link": "https://seaofstarsgame.co/",
-        "carver": "Video Games"
-      },
-      {
         "name": "Sea of Stars",
         "link": "https://seaofstarsgame.co/"
       },
       {
         "name": "Kirby and the Forgotten Land",
         "link": "https://www.nintendo.com/us/store/products/kirby-and-the-forgotten-land-switch/"
-      },
-      {
-        "name": "ARTEZA Rollerball Pen 0.7mm Fine\nRotring 800 Mechanical Pencil\nFujifilm X100VI\nUniqlo Socks!\nOn Running Shoes\nRimowa Luggage",
-        "link": "https://www.amazon.com/Arteza-Rollerball-Journaling-Writing-Sketching/dp/B0819SWQQV/?th=1",
-        "carver": "Products"
       },
       {
         "name": "ARTEZA Rollerball Pen 0.7mm Fine",
@@ -3080,11 +3033,6 @@
       {
         "name": "Rimowa Luggage",
         "link": "https://www.rimowa.com/us/en/home"
-      },
-      {
-        "name": "Guided Access on iPad\nToy Story\nSlumberPod\nBluey Experience in NYC",
-        "link": "https://support.apple.com/en-us/111795",
-        "carver": "Parenting"
       },
       {
         "name": "Guided Access on iPad",
@@ -3184,11 +3132,11 @@
         "link": "https://www.imdb.com/title/tt28650488/"
       },
       {
-        "name": "Brooks Vanguard sneakers‍",
+        "name": "Brooks Vanguard sneakers",
         "link": "https://www.brooksrunning.com/en_us/featured/unisex-lifestyle-shoes/brooks-vanguard/100059.html?srsltid=AfmBOormYAkyiPz_dIVWW6yFjI7AxEWeHaLDR0KpX4lbCv3rKy1BiG2o"
       },
       {
-        "name": "WeAreDevelopers event with J.P. Morgan",
+        "name": "WeAreDevelopers event with J.P. Morgan",
         "link": "http://wearedevelopers.com/acquired"
       }
     ],
@@ -3216,7 +3164,7 @@
         "link": "https://www.volvocars.com/us/cars/ex30-electric/"
       },
       {
-        "name": "The San Francisco Symphony‍",
+        "name": "The San Francisco Symphony",
         "link": "https://www.sfsymphony.org/"
       },
       {
@@ -3274,64 +3222,15 @@
       {
         "name": "Comedian",
         "link": "https://www.imdb.com/title/tt0328962/?ref_=nv_sr_srsg_4_tt_4_nm_4_in_0_q_comedian"
-      },
-      {
-        "name": "Silo Season 3",
-        "link": "https://tv.apple.com/us/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice"
-      },
-      {
-        "name": "Tires Season 3",
-        "link": "https://www.imdb.com/title/tt31491435/"
-      },
-      {
-        "name": "Ratio 8 Coffee Maker",
-        "link": "https://link.acquired.fm/4iNsnAo"
-      },
-      {
-        "name": "Trade Coffee",
-        "link": "https://link.acquired.fm/4gDhPCJ"
-      },
-      {
-        "name": "Quarterback",
-        "link": "https://www.imdb.com/title/tt26777035/"
-      },
-      {
-        "name": "Comedian",
-        "link": "https://www.imdb.com/title/tt0328962/?ref_=nv_sr_srsg_4_tt_4_nm_4_in_0_q_comedian"
       }
     ],
     "url": "https://www.acquired.fm/episodes/home-depot"
   },
   {
     "title": "Seinfeld",
-    "episode": "Season undefined, Episode 3",
+    "episode": "Episode 3",
     "date": "October 18, 2026",
     "carveOuts": [
-      {
-        "name": "Seinfeld - \"The Marine Biologist\"",
-        "link": "https://www.imdb.com/title/tt0697734/"
-      },
-      {
-        "name": "Seinfeld - \"The Jacket\"",
-        "link": "https://www.imdb.com/title/tt0697717/"
-      },
-      {
-        "name": "Seinfeld - \"The Dinner Party\"",
-        "link": "https://www.imdb.com/title/tt0697685/"
-      },
-      {
-        "name": "An Unnecessary Data Exploration by Andy Kirk",
-        "link": "https://seinfeld.visualisingdata.com/",
-        "carver": "The Seinfeld Chronicles"
-      },
-      {
-        "name": "Buck's of Woodside",
-        "link": "https://buckswoodside.com/"
-      },
-      {
-        "name": "Tin Can",
-        "link": "https://tincan.kids/"
-      },
       {
         "name": "Seinfeld - \"The Marine Biologist\"",
         "link": "https://www.imdb.com/title/tt0697734/"
@@ -3362,29 +3261,9 @@
   },
   {
     "title": "LEGO",
-    "episode": "Season undefined, Episode 4",
+    "episode": "Episode 4",
     "date": "December 6, 2026",
     "carveOuts": [
-      {
-        "name": "The Wall Street Journal Weekend Edition (Physical Print Subscription)",
-        "link": "https://link.acquired.fm/wsj-print-carveout"
-      },
-      {
-        "name": "Project Hail Mary",
-        "link": "https://www.imdb.com/title/tt12042730/"
-      },
-      {
-        "name": "Eleven Reader",
-        "link": "https://link.acquired.fm/elevenreader-carveout"
-      },
-      {
-        "name": "Lorne",
-        "link": "https://www.imdb.com/title/tt39847629/"
-      },
-      {
-        "name": "You Can See Everything",
-        "link": "https://www.imdb.com/title/tt45368240/"
-      },
       {
         "name": "The Wall Street Journal Weekend Edition (Physical Print Subscription)",
         "link": "https://link.acquired.fm/wsj-print-carveout"
