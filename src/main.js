@@ -17,7 +17,9 @@ fetch("/carve-outs.json")
                     const linkText = carveOut.carver
                       ? `${carveOut.name} (by ${carveOut.carver})`
                       : carveOut.name;
-                    return `<li><a href="${carveOut.link}" target="_blank">${linkText}</a></li>`;
+                    return carveOut.link
+                      ? `<li><a href="${carveOut.link}" target="_blank">${linkText}</a></li>`
+                      : `<li>${linkText}</li>`;
                   })
                   .join("")}
               </ul>
